@@ -1,0 +1,15 @@
+﻿# Maven
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Build output (si usas javac directo)
+out/
+
+# OS junk
+.DS_Store
+Thumbs.db
